@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main(){
+  int e;
+  cout<<"enter e\n";
+  cin>>e;
+  if(e%2==0){
+    cout<<"true\n";
+  }
+  else{
+    cout<<"false";
+  }
+  return 0;
+}
