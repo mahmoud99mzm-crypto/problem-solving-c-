@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+int main(){
+double linght;
+cout<<"enter linght\n";
+cin>>linght;
+double area=linght*linght;
+cout<<"area="<<area;
+}
