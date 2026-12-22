@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+double lenght, width;
+    cout<<"enter lenght"<<endl;
+    cin>>lenght;
+    cout<<"enter width"<<endl;
+    cin>>width;
+double area=lenght*width ;
+double Perimeter=2*(lenght + width);
+    cout<<"area="<<area<<endl;
+    cout<<"Perimeter="<<Perimeter<<endl;
+
+
+    return 0;
+}
